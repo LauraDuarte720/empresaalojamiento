@@ -102,7 +102,7 @@ public class AlojamientoRepositorio implements IAlojamientoRepositorio {
                 return (List<Alojamiento>) datos;
             }
         } catch (Exception e) {
-            System.err.println("Error cargando alojamientos: " + e.getMessage());
+            throw new IllegalStateException("No se pudo leer " + Constantes.RUTA_ALOJAMIENTOS + ". Se conserva el archivo original.", e);
         }
         return new ArrayList<>();
     }
