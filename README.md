@@ -25,7 +25,16 @@ Run the command for your system from the repository root so the application can 
 | Windows PowerShell | `.\mvnw.cmd javafx:run` | `.\mvnw.cmd test` |
 | Linux or macOS | `./mvnw javafx:run` | `./mvnw test` |
 
-**Try a booking.** The interface is in Spanish. From the welcome screen, select **Ir a pantalla de inicio**, then **Ingresar → Iniciar Sesion**. Sign in with the guest demo account and open **Ver alojamientos** to browse properties. Choose a property, select a room for a hotel, enter dates and a guest count, and select **Pagar Reserva**. You can find the booking under **Ver reservas** and the invoice in `facturas/`. The administrator demo account opens the property management and reporting screens. [Demo sign-in details for both roles](src/main/java/co/edu/uniquindio/empresaalojamiento/controladores/ControladorPrincipal.java#L234-L240)
+### Demo accounts
+
+Both accounts are active in the bundled demo data. From the welcome screen, select **Ir a pantalla de inicio**, then **Ingresar → Iniciar Sesion** and enter one of these local application logins.
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Guest | `suarezjoab2706@gmail.com` | `Contrasena123*` |
+| Administrator | `joablsuarez@gmail.com` | `Contrasena123*` |
+
+**Try a booking.** Sign in as the guest and open **Ver alojamientos**. Choose a property (and a room for a hotel), enter dates and a guest count, then select **Pagar Reserva**. The booking appears under **Ver reservas** and the PDF invoice in `facturas/`. Sign in as the administrator to explore property management and reporting.
 
 ## Main features
 
