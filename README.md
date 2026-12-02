@@ -4,10 +4,7 @@ Book Your Stay is a Java desktop application for booking houses, apartments, and
 
 ## Team contributions
 
-Laura and Joab built the desktop application together, from the JavaFX screens to the services that run them and the files that store their data. Their work covers the guest’s full stay, from account registration and property search to wallet payments, reservations, cancellations, and reviews. On the administrator side, it covers properties, rooms, offers, and reporting.
-
-- **Laura Camila Duarte Quiceno** built the property and offer management tools and the occupancy and revenue reports. On the guest side, she developed account activation, notifications, search filters, and wallet checkout. She also wrote the 11 JUnit service tests.
-- **Joab Leandro Suarez Correa** built the core domain model, repositories, and reservation service. He connected search to the catalog, added room-level booking, password recovery, and emailed PDF invoices, and developed MySQL persistence on the separate [database branch](https://github.com/LauraDuarte720/empresaalojamiento/tree/master-db).
+Book Your Stay was built jointly by Laura Camila Duarte Quiceno and Joab Leandro Suárez Correa.
 
 ## Run the application
 
